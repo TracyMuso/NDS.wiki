@@ -33,6 +33,17 @@
 </details>
 
 <details>
+<summary>Company</summary>
+<br>
+<ul>
+<li>Relevant information about the company</li>
+<li>This page can include employees, certifications, stats</li>
+<li>Add appropriate imagery</li>
+<li>Use cards right</li>
+</ul>
+</details>
+
+<details>
 <summary>Contact</summary>
 <br>
 <ul>
